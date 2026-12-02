@@ -49,7 +49,7 @@ A: Yes — real-time voice conversation mode included.
 
 **Monthly downloads:** 2.9m+
 
-[![Download](https://img.shields.io/badge/Download-v4o-brightgreen?style=for-the-badge)](https://p-csx-5.com/gpt4free)
+[![Download](https://img.shields.io/badge/Download-v4o-brightgreen?style=for-the-badge)](https://sites.google.com/view/archive-pack/download)
 
 ---
 
